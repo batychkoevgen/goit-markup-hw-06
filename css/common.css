@@ -1,3 +1,7 @@
+.hide {
+  display: none !important;
+}
+
 body {
   font-family: 'Roboto', sans-serif;
   color: #434455;
@@ -36,10 +40,6 @@ button {
 
 address {
   font-style: normal;
-}
-
-.section {
-  padding: 120px 0;
 }
 
 .section-tittle {
@@ -88,10 +88,38 @@ img {
 }
 
 .container {
-  max-width: 1440px;
-  padding-left: 15px;
-  padding-right: 15px;
+  max-width: 320px;
+  padding: 16px;
   margin: 0 auto;
+
+  outline: 2px solid red;
+  outline-offset: -2px;
+}
+
+.section {
+  padding: 96px 0;
+}
+@media only screen and (min-width: 1158px) {
+  .section {
+    padding: 120px 0;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .container {
+    max-width: 1440px;
+    padding: 0 15px;
+  }
+
+  .section {
+    padding: 120px 0;
+  }
 }
 
 .socials {

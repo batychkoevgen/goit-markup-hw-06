@@ -1,48 +1,75 @@
 .footer {
+  padding: 96px 0;
   background-color: #2e2f42;
-  padding: 100px 0;
+}
+
+.footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 72px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .logo-footer {
   display: block;
+  margin-bottom: 16px;
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.33333;
+  line-height: 1.17;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #f4f4fd;
-  margin-bottom: 16px;
 }
+
 .logo-footer .accent {
   color: #4d5ae5;
 }
 
 .footer-text {
+  max-width: 288px;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
   color: #f4f4fd;
 }
 
-.footer-left {
-  max-width: 264px;
-}
-
-.footer-icon {
-  color: #f4f4fd;
+.footer-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .footer-caption {
   margin-bottom: 16px;
   font-weight: 500;
-  color: #fff;
-}
-
-.footer-wrapper {
-  margin-left: 120px;
-  margin-right: auto;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #ffffff;
 }
 
 .footer .socials {
+  display: flex;
   gap: 16px;
+}
+
+.footer .socials-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4d5ae5;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .footer .socials-link:hover,
@@ -50,80 +77,150 @@
   background-color: #31d0aa;
 }
 
-.footer .container {
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
+.footer-icon {
+  fill: #f4f4fd;
+  color: #f4f4fd;
 }
 
-.btn-filled {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: row;
-  gap: 16px;
-
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.04em;
-  color: #fff;
-  background-color: #4d5ae5;
-  border-radius: 4px;
-  padding: 8px 24px;
-  width: 165px;
-  height: 40px;
-  max-width: 165px;
-  font-weight: 500;
-
-  transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
-  transition-property: background-color;
-}
-.footer .btn-filled:hover,
-.footer .btn-filled:focus {
-  background-color: #31d0aa;
-}
-
-.footer .modal-btn-icon {
-  color: #fff;
+.subscribe {
+  width: 100%;
 }
 
 .footer-form {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: 24px;
+  gap: 16px;
+}
+
+.footer-form-label {
+  width: 100%;
 }
 
 .footer-form-input {
-  font-size: 12px;
-  line-height: 1.17;
-  letter-spacing: 0.04em;
-
-  padding: 8px 16px;
-  width: 264px;
+  width: 100%;
   height: 40px;
-  gap: 24px;
+  padding-left: 16px;
 
-  color: #fff;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: #ffffff;
 
   background-color: transparent;
-  outline: transparent;
-  border: 1px solid #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 4px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  outline: transparent;
 
-  transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
-  transition-property: border-color;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-form-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .footer-form-input:focus {
   border-color: #31d0aa;
 }
-.footer-form-input::placeholder {
-  color: #fff;
+
+.footer-form .btn.btn-filled {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 165px;
+  height: 40px;
+  padding: 8px 24px;
+
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+
+  background-color: #4d5ae5;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.footer .modal-form-input {
-  font-size: 12px;
-  line-height: 1.17;
-  letter-spacing: 0.04em;
+.footer-form .btn.btn-filled:hover,
+.footer-form .btn.btn-filled:focus {
+  background-color: #31d0aa;
+}
+
+.footer-form .modal-btn-icon {
+  margin-left: 16px;
+  fill: #ffffff;
+  color: #ffffff;
+}
+
+/* Планшетна версія (від 768px) */
+@media screen and (min-width: 768px) {
+  .footer .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 24px;
+    row-gap: 72px;
+    padding: 0 108px;
+  }
+
+  .footer-left,
+  .footer-wrapper {
+    align-items: flex-start;
+  }
+
+  .footer-text {
+    max-width: 264px;
+  }
+
+  .footer-caption {
+    text-align: left;
+  }
+
+  .footer-form {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .footer-form-label {
+    width: auto;
+  }
+
+  .footer-form-input {
+    width: 264px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0;
+  }
+
+  .footer .container {
+    flex-wrap: nowrap;
+    gap: 0;
+    padding: 0 15px;
+  }
+
+  .footer-left {
+    margin-right: 120px;
+  }
+
+  .subscribe {
+    width: auto;
+    margin-left: auto;
+  }
+
+  .footer-form-input {
+    border-color: #ffffff;
+  }
+
+  .footer-form-input::placeholder {
+    color: #ffffff;
+  }
 }
