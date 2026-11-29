@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 .hide {
   display: none !important;
 }
@@ -5,7 +11,7 @@
 body {
   font-family: 'Roboto', sans-serif;
   color: #434455;
-  background-color: #fff;
+  background-color: #ffffff;
   line-height: 1.5;
   letter-spacing: 0.02em;
   font-size: 16px;
@@ -64,6 +70,7 @@ address {
   text-transform: uppercase;
   color: #2e2f42;
 }
+
 .logo .accent {
   color: #4d5ae5;
 }
@@ -88,18 +95,10 @@ img {
 }
 
 .container {
+  box-sizing: border-box;
   max-width: 320px;
   padding: 0 16px;
   margin: 0 auto;
-}
-
-.section {
-  padding: 96px 0;
-}
-@media only screen and (min-width: 1158px) {
-  .section {
-    padding: 120px 0;
-  }
 }
 
 @media screen and (min-width: 768px) {
@@ -113,7 +112,13 @@ img {
     max-width: 1158px;
     padding: 0 15px;
   }
+}
 
+.section {
+  padding: 96px 0;
+}
+
+@media screen and (min-width: 1158px) {
   .section {
     padding: 120px 0;
   }
@@ -123,6 +128,7 @@ img {
   display: flex;
   gap: 24px;
 }
+
 .socials-item {
   width: 40px;
   height: 40px;
@@ -136,9 +142,7 @@ img {
   height: 100%;
 
   border-radius: 40px;
-
   background-color: #4d5ae5;
 
-  transition: 250ms ease-out;
-  transition-property: background-color;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
