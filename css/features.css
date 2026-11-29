@@ -48,7 +48,7 @@
   }
 }
 
-.features-subtittle {
+.features-subtitle {
   margin-bottom: 8px;
   font-weight: 700;
   font-size: 36px;
@@ -59,13 +59,13 @@
 }
 
 @media screen and (min-width: 768px) {
-  .features-subtittle {
+  .features-subtitle {
     text-align: left;
   }
 }
 
 @media screen and (min-width: 1158px) {
-  .features-subtittle {
+  .features-subtitle {
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;

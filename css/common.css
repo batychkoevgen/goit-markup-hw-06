@@ -89,7 +89,7 @@ img {
 
 .container {
   max-width: 320px;
-  padding: 16px;
+  padding: 0 16px;
   margin: 0 auto;
 }
 
@@ -110,7 +110,7 @@ img {
 
 @media screen and (min-width: 1158px) {
   .container {
-    max-width: 1440px;
+    max-width: 1158px;
     padding: 0 15px;
   }
 
